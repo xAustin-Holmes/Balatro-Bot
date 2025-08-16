@@ -1,0 +1,1502 @@
+[
+  {
+    "Num":1,
+    "Joker":"Joker",
+    "Effect":"+4 Mult",
+    "Cost":2,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":2,
+    "Joker":"Greedy Joker",
+    "Effect":"Played cards with Diamond suit give +3 Mult when scored",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":3,
+    "Joker":"Lusty Joker",
+    "Effect":"Played cards with Heart suit give +3 Mult when scored",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":4,
+    "Joker":"Wrathful Joker",
+    "Effect":"Played cards with Spade suit give +3 Mult when scored",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":5,
+    "Joker":"Gluttonous Joker",
+    "Effect":"Played cards with Club suit give +3 Mult when scored",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":6,
+    "Joker":"Jolly Joker",
+    "Effect":"+8 Mult if played hand contains a Pair",
+    "Cost":3,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":7,
+    "Joker":"Zany Joker",
+    "Effect":"+12 Mult if played hand contains a Three of a Kind",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":8,
+    "Joker":"Mad Joker",
+    "Effect":"+10 Mult if played hand contains a Two Pair",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":9,
+    "Joker":"Crazy Joker",
+    "Effect":"+12 Mult if played hand contains a Straight",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":10,
+    "Joker":"Droll Joker",
+    "Effect":"+10 Mult if played hand contains a Flush",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":11,
+    "Joker":"Sly Joker",
+    "Effect":"+50 Chips if played hand contains a Pair",
+    "Cost":3,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":12,
+    "Joker":"Wily Joker",
+    "Effect":"+100 Chips if played hand contains a Three of a Kind",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":13,
+    "Joker":"Clever Joker",
+    "Effect":"+80 Chips if played hand contains a Two Pair",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":14,
+    "Joker":"Devious Joker",
+    "Effect":"+100 Chips if played hand contains a Straight",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":15,
+    "Joker":"Crafty Joker",
+    "Effect":"+80 Chips if played hand contains a Flush",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":16,
+    "Joker":"Half Joker",
+    "Effect":"+20 Mult if played hand contains 3 or fewer cards.",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":17,
+    "Joker":"Joker Stencil",
+    "Effect":"X1 Mult for each empty Joker slot. Joker Stencil included(Currently X1 Mult)",
+    "Cost":8,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":18,
+    "Joker":"Four Fingers",
+    "Effect":"All Flushes and Straights can be made with 4 cards",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":19,
+    "Joker":"Mime",
+    "Effect":"Retrigger all card held in hand abilities",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"...",
+    "Act":"On Held"
+  },
+  {
+    "Num":20,
+    "Joker":"Credit Card",
+    "Effect":"Go up to -$20 in debt",
+    "Cost":1,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":21,
+    "Joker":"Ceremonial Dagger",
+    "Effect":"When Blind is selected, destroy Joker to the right and permanently add double its sell value to this Mult (Currently +0 Mult)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":22,
+    "Joker":"Banner",
+    "Effect":"+30 Chips for each remaining discard",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":23,
+    "Joker":"Mystic Summit",
+    "Effect":"+15 Mult when 0 discards remaining",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":24,
+    "Joker":"Marble Joker",
+    "Effect":"Adds one Stone card to the deck when Blind is selected",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":25,
+    "Joker":"Loyalty Card",
+    "Effect":"X4 Mult every 6 hands played5 remaining",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":26,
+    "Joker":"8 Ball",
+    "Effect":"1 in 4 chance for each played 8 to create a Tarot card when scored(Must have room)",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":"On Scored"
+  },
+  {
+    "Num":27,
+    "Joker":"Misprint",
+    "Effect":"+0-23 Mult",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":28,
+    "Joker":"Dusk",
+    "Effect":"Retrigger all played cards in final hand of the round",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"...",
+    "Act":"On Scored"
+  },
+  {
+    "Num":29,
+    "Joker":"Raised Fist",
+    "Effect":"Adds double the rank of lowest ranked card held in hand to Mult",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Held"
+  },
+  {
+    "Num":30,
+    "Joker":"Chaos the Clown",
+    "Effect":"1 free Reroll per shop",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":31,
+    "Joker":"Fibonacci",
+    "Effect":"Each played Ace, 2, 3, 5, or 8 gives +8 Mult when scored",
+    "Cost":8,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":32,
+    "Joker":"Steel Joker",
+    "Effect":"Gives X0.2 Mult for each Steel Card in your full deck(Currently X1 Mult)",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start. (Can only appear in the shop when there is a Steel Card in the deck.)",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":33,
+    "Joker":"Scary Face",
+    "Effect":"Played face cards give +30 Chips when scored",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"On Scored"
+  },
+  {
+    "Num":34,
+    "Joker":"Abstract Joker",
+    "Effect":"+3 Mult for each Joker card(Currently +0 Mult)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":35,
+    "Joker":"Delayed Gratification",
+    "Effect":"Earn $2 per discard if no discards are used by end of the round",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":36,
+    "Joker":"Hack",
+    "Effect":"Retrigger each played 2, 3, 4, or 5",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"...",
+    "Act":"On Scored"
+  },
+  {
+    "Num":37,
+    "Joker":"Pareidolia",
+    "Effect":"All cards are considered face cards",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":38,
+    "Joker":"Gros Michel",
+    "Effect":"+15 Mult1 in 6 chance this is destroyed at the end of round.",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":39,
+    "Joker":"Even Steven",
+    "Effect":"Played cards with even rank give +4 Mult when scored(10, 8, 6, 4, 2)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":40,
+    "Joker":"Odd Todd",
+    "Effect":"Played cards with odd rank give +31 Chips when scored(A, 9, 7, 5, 3)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"On Scored"
+  },
+  {
+    "Num":41,
+    "Joker":"Scholar",
+    "Effect":"Played Aces give +20 Chips and +4 Mult when scored",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"++",
+    "Act":"On Scored"
+  },
+  {
+    "Num":42,
+    "Joker":"Business Card",
+    "Effect":"Played face cards have a 1 in 2 chance to give $2 when scored",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":"On Scored"
+  },
+  {
+    "Num":43,
+    "Joker":"Supernova",
+    "Effect":"Adds the number of times poker hand has been played this run to Mult",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":44,
+    "Joker":"Ride the Bus",
+    "Effect":"This Joker gains +1 Mult per consecutive hand played without a scoring face card(Currently +0 Mult)",
+    "Cost":6,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Mixed"
+  },
+  {
+    "Num":45,
+    "Joker":"Space Joker",
+    "Effect":"1 in 4 chance to upgrade level of played poker hand",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":"On Played"
+  },
+  {
+    "Num":46,
+    "Joker":"Egg",
+    "Effect":"Gains $3 of sell value at end of round",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":47,
+    "Joker":"Burglar",
+    "Effect":"When Blind is selected, gain +3 Hands and lose all discards",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":48,
+    "Joker":"Blackboard",
+    "Effect":"X3 Mult if all cards held in hand are Spades or Clubs",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":49,
+    "Joker":"Runner",
+    "Effect":"Gains +15 Chips if played hand contains a Straight(Currently +0 Chips)",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Mixed"
+  },
+  {
+    "Num":50,
+    "Joker":"Ice Cream",
+    "Effect":"+100 Chips-5 Chips for every hand played",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":51,
+    "Joker":"DNA",
+    "Effect":"If first hand of round has only 1 card, add a permanent copy to deck and draw it to hand",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":"On Played"
+  },
+  {
+    "Num":52,
+    "Joker":"Splash",
+    "Effect":"Every played card counts in scoring",
+    "Cost":3,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":53,
+    "Joker":"Blue Joker",
+    "Effect":"+2 Chips for each remaining card in deck(Currently +104 Chips)",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":54,
+    "Joker":"Sixth Sense",
+    "Effect":"If first hand of round is a single 6, destroy it and create a Spectral card(Must have room)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":55,
+    "Joker":"Constellation",
+    "Effect":"This Joker gains X0.1 Mult every time a Planet card is used(Currently X1 Mult)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":56,
+    "Joker":"Hiker",
+    "Effect":"Every played card permanently gains +5 Chips when scored",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"On Scored"
+  },
+  {
+    "Num":57,
+    "Joker":"Faceless Joker",
+    "Effect":"Earn $5 if 3 or more face cards are discarded at the same time",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":"On Discard"
+  },
+  {
+    "Num":58,
+    "Joker":"Green Joker",
+    "Effect":"+1 Mult per hand played-1 Mult per discard(Currently +0 Mult)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Mixed"
+  },
+  {
+    "Num":59,
+    "Joker":"Superposition",
+    "Effect":"Create a Tarot card if poker hand contains an Ace and a Straight(Must have room)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":"Indep."
+  },
+  {
+    "Num":60,
+    "Joker":"To Do List",
+    "Effect":"Earn $4 if poker hand is a [Poker Hand], poker hand changes at end of round",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":"On Played"
+  },
+  {
+    "Num":61,
+    "Joker":"Cavendish",
+    "Effect":"X3 Mult1 in 1000 chance this card is destroyed at the end of round",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start. (Can only appear in the shop when Gros Michel has destroyed itself in the current run.)",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":62,
+    "Joker":"Card Sharp",
+    "Effect":"X3 Mult if played poker hand has already been played this round",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":63,
+    "Joker":"Red Card",
+    "Effect":"This Joker gains +3 Mult when any Booster Pack is skipped(Currently +0 Mult)",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":64,
+    "Joker":"Madness",
+    "Effect":"When Small Blind or Big Blind is selected, gain X0.5 Mult and destroy a random Joker(Currently X1 Mult)",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":65,
+    "Joker":"Square Joker",
+    "Effect":"This Joker gains +4 Chips if played hand has exactly 4 cards(Currently 0 Chips)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Mixed"
+  },
+  {
+    "Num":66,
+    "Joker":"S\u00e9ance",
+    "Effect":"If poker hand is a Straight Flush, create a random Spectral card(Must have room)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":"Indep."
+  },
+  {
+    "Num":67,
+    "Joker":"Riff-Raff",
+    "Effect":"When Blind is selected, create 2 Common Jokers(Must have room)",
+    "Cost":6,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":68,
+    "Joker":"Vampire",
+    "Effect":"This Joker gains X0.1 Mult per scoring Enhanced card played, removes card Enhancement(Currently X1 Mult)",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Mixed"
+  },
+  {
+    "Num":69,
+    "Joker":"Shortcut",
+    "Effect":"Allows Straights to be made with gaps of 1 rank(ex: 10 8 6 5 3)",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":70,
+    "Joker":"Hologram",
+    "Effect":"This Joker gains X0.25 Mult every time a playing card is added to your deck(Currently X1 Mult)",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":71,
+    "Joker":"Vagabond",
+    "Effect":"Create a Tarot card if hand is played with $4 or less",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":"Indep."
+  },
+  {
+    "Num":72,
+    "Joker":"Baron",
+    "Effect":"Each King held in hand gives X1.5 Mult",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"On Held"
+  },
+  {
+    "Num":73,
+    "Joker":"Cloud 9",
+    "Effect":"Earn $1 for each 9 in your full deck at end of round(Currently $4)",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":74,
+    "Joker":"Rocket",
+    "Effect":"Earn $1 at end of round. Payout increases by $2 when Boss Blind is defeated",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":75,
+    "Joker":"Obelisk",
+    "Effect":"This Joker gains X0.2 Mult per consecutive hand played without playing your most played poker hand(Currently X1 Mult)",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Mixed"
+  },
+  {
+    "Num":76,
+    "Joker":"Midas Mask",
+    "Effect":"All played face cards become Gold cards when scored",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":"On Played"
+  },
+  {
+    "Num":77,
+    "Joker":"Luchador",
+    "Effect":"Sell this card to disable the current Boss Blind",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":78,
+    "Joker":"Photograph",
+    "Effect":"First played face card gives X2 Mult when scored",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"On Scored"
+  },
+  {
+    "Num":79,
+    "Joker":"Gift Card",
+    "Effect":"Add $1 of sell value to every Joker and Consumable card at end of round",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":80,
+    "Joker":"Turtle Bean",
+    "Effect":"+5 hand size, reduces by 1 each round",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":81,
+    "Joker":"Erosion",
+    "Effect":"+4 Mult for each card below [the deck's starting size] in your full deck(Currently +0 Mult)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":82,
+    "Joker":"Reserved Parking",
+    "Effect":"Each face card held in hand has a 1 in 2 chance to give $1",
+    "Cost":6,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":"On Held"
+  },
+  {
+    "Num":83,
+    "Joker":"Mail-In Rebate",
+    "Effect":"Earn $5 for each discarded [rank], rank changes every round",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":"On Discard"
+  },
+  {
+    "Num":84,
+    "Joker":"To the Moon",
+    "Effect":"Earn an extra $1 of interest for every $5 you have at end of round",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":85,
+    "Joker":"Hallucination",
+    "Effect":"1 in 2 chance to create a Tarot card when any Booster Pack is opened(Must have room)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":86,
+    "Joker":"Fortune Teller",
+    "Effect":"+1 Mult per Tarot card used this run(Currently +0)",
+    "Cost":6,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":87,
+    "Joker":"Juggler",
+    "Effect":"+1 hand size",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":88,
+    "Joker":"Drunkard",
+    "Effect":"+1 discard each round",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":89,
+    "Joker":"Stone Joker",
+    "Effect":"Gives +25 Chips for each Stone Card in your full deck(Currently +0 Chips)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start. (Can only appear in the shop when there is a Stone Card in the deck.)",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":90,
+    "Joker":"Golden Joker",
+    "Effect":"Earn $4 at end of round",
+    "Cost":6,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":91,
+    "Joker":"Lucky Cat",
+    "Effect":"This Joker gains X0.25 Mult every time a Lucky card successfully triggers(Currently X1 Mult)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start. (Can only appear in the shop when there is a Lucky Card in the deck.)",
+    "Type":"Xm",
+    "Act":"Mixed"
+  },
+  {
+    "Num":92,
+    "Joker":"Baseball Card",
+    "Effect":"Uncommon Jokers each give X1.5 Mult",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"On Other Jokers"
+  },
+  {
+    "Num":93,
+    "Joker":"Bull",
+    "Effect":"+2 Chips for each $1 you have(Currently +0 Chips)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":94,
+    "Joker":"Diet Cola",
+    "Effect":"Sell this card to create a free Double Tag",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":95,
+    "Joker":"Trading Card",
+    "Effect":"If first discard of round has only 1 card, destroy it and earn $3",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+$",
+    "Act":"On Discard"
+  },
+  {
+    "Num":96,
+    "Joker":"Flash Card",
+    "Effect":"This Joker gains +2 Mult per reroll in the shop(Currently +0 Mult)",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":97,
+    "Joker":"Popcorn",
+    "Effect":"+20 Mult-4 Mult per round played",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":98,
+    "Joker":"Spare Trousers",
+    "Effect":"This Joker gains +2 Mult if played hand contains a Two Pair(Currently +0 Mult)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"Mixed"
+  },
+  {
+    "Num":99,
+    "Joker":"Ancient Joker",
+    "Effect":"Each played card with [suit] gives X1.5 Mult when scored,suit changes at end of round",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"On Scored"
+  },
+  {
+    "Num":100,
+    "Joker":"Ramen",
+    "Effect":"X2 Mult, loses X01 Mult per card discarded",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Mixed"
+  },
+  {
+    "Num":101,
+    "Joker":"Walkie Talkie",
+    "Effect":"Each played 10 or 4 gives +10 Chips and +4 Mult when scored",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"++",
+    "Act":"On Scored"
+  },
+  {
+    "Num":102,
+    "Joker":"Seltzer",
+    "Effect":"Retrigger all cards played for the next 10 hands",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"...",
+    "Act":"On Scored"
+  },
+  {
+    "Num":103,
+    "Joker":"Castle",
+    "Effect":"This Joker gains +3 Chips per discarded [suit] card, suit changes every round(Currently +0 Chips)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+c",
+    "Act":"Mixed"
+  },
+  {
+    "Num":104,
+    "Joker":"Smiley Face",
+    "Effect":"Played face cards give +5 Mult when scored",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Available from start.",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":105,
+    "Joker":"Campfire",
+    "Effect":"This Joker gains X0.25 Mult for each card sold, resets when Boss Blind is defeated(Currently X1 Mult)",
+    "Cost":9,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Available from start.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":106,
+    "Joker":"Golden Ticket",
+    "Effect":"Played Gold cards earn $4 when scored",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Play a 5 card hand that contains only Gold cards. (Can only appear in the shop when there is a Gold Card in the deck.)",
+    "Type":"+$",
+    "Act":"On Scored"
+  },
+  {
+    "Num":107,
+    "Joker":"Mr. Bones",
+    "Effect":"Prevents Death if chips scored are at least 25% of required chipsself destructs",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Lose five runs.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":108,
+    "Joker":"Acrobat",
+    "Effect":"X3 Mult on final hand of round",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Play 200 hands",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":109,
+    "Joker":"Sock and Buskin",
+    "Effect":"Retrigger all played face cards",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Play 300 face cards across all runs.",
+    "Type":"...",
+    "Act":"On Scored"
+  },
+  {
+    "Num":110,
+    "Joker":"Swashbuckler",
+    "Effect":"Adds the sell value of all other owned Jokers to Mult(Currently +1 Mult)",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Sell 20 Jokers.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":111,
+    "Joker":"Troubadour",
+    "Effect":"+2 hand size,-1 hand per round",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Win 5 consecutive rounds by playing only a single hand in each. (Discards are fine.)",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":112,
+    "Joker":"Certificate",
+    "Effect":"When round begins, add a random playing card with a random seal to your hand",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have a Gold card with a Gold Seal.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":113,
+    "Joker":"Smeared Joker",
+    "Effect":" Hearts and Diamonds count as the same suit, Spades and Clubs count as the same suit",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have 3 or more Wild Cards in your deck.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":114,
+    "Joker":"Throwback",
+    "Effect":"X0.25 Mult for each Blind skipped this run(Currently X1 Mult)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Continue a run from the Main Menu.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":115,
+    "Joker":"Hanging Chad",
+    "Effect":"Retrigger first played card used in scoring 2 additional times",
+    "Cost":4,
+    "Rarity":"Common",
+    "Unlock Requirement":"Beat a Boss Blind with a High Card hand.",
+    "Type":"...",
+    "Act":"On Scored"
+  },
+  {
+    "Num":116,
+    "Joker":"Rough Gem",
+    "Effect":"Played cards with Diamond suit earn $1 when scored",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have at least 30 Diamonds in your deck",
+    "Type":"+$",
+    "Act":"On Scored"
+  },
+  {
+    "Num":117,
+    "Joker":"Bloodstone",
+    "Effect":"1 in 2 chance for played cards with Heart suit to give X1.5 Mult when scored",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have at least 30 Hearts in your deck.",
+    "Type":"Xm",
+    "Act":"On Scored"
+  },
+  {
+    "Num":118,
+    "Joker":"Arrowhead",
+    "Effect":"Played cards with Spade suit give +50 Chips when scored",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have at least 30 Spades in your deck.",
+    "Type":"+c",
+    "Act":"On Scored"
+  },
+  {
+    "Num":119,
+    "Joker":"Onyx Agate",
+    "Effect":"Played cards with Club suit give +7 Mult when scored",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have at least 30 Clubs in your deck",
+    "Type":"+m",
+    "Act":"On Scored"
+  },
+  {
+    "Num":120,
+    "Joker":"Glass Joker",
+    "Effect":"This Joker gains X0.75 Mult for every Glass Card that is destroyed(Currently X1 Mult)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have 5 or more Glass cards in your deck. (Can only appear in the shop when there is a Glass Card in the deck.)",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":121,
+    "Joker":"Showman",
+    "Effect":"Joker, Tarot, Planet, and Spectral cards may appear multiple times",
+    "Cost":5,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Reach Ante level 4",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":122,
+    "Joker":"Flower Pot",
+    "Effect":"X3 Mult if poker hand contains a Diamond card, Club card, Heart card, and Spade card",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Reach Ante Level 8",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":123,
+    "Joker":"Blueprint",
+    "Effect":"Copies ability of Joker to the right",
+    "Cost":10,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win 1 run.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":124,
+    "Joker":"Wee Joker",
+    "Effect":"This Joker gains +8 Chips when each played 2 is scored(Currently +0 Chips)",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win a run in 18 or fewer rounds.",
+    "Type":"+c",
+    "Act":"Mixed"
+  },
+  {
+    "Num":125,
+    "Joker":"Merry Andy",
+    "Effect":"+3 discards each round,-1 hand size",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Win a run in 12 or fewer rounds",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":126,
+    "Joker":"Oops! All 6s",
+    "Effect":"Doubles all listed probabilities(ex: 1 in 3 -> 2 in 3)",
+    "Cost":4,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Earn at least 10,000 Chips in a single hand.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":127,
+    "Joker":"The Idol",
+    "Effect":"Each played [rank] of [suit] gives X2 Mult when scoredCard changes every round",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"In one hand, earn at least 1,000,000 Chips.",
+    "Type":"Xm",
+    "Act":"On Scored"
+  },
+  {
+    "Num":128,
+    "Joker":"Seeing Double",
+    "Effect":"X2 Mult if played hand has a scoring Club card and a scoring card of any other suit",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Play a hand that contains four 7 of Clubs.Other suits that count as clubs (e.g. wild suits) with rank 7 will also count.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":129,
+    "Joker":"Matador",
+    "Effect":"Earn $8 if played hand triggers the Boss Blind ability",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Defeat a Boss Blind in one hand, without using discards.",
+    "Type":"+$",
+    "Act":"Indep."
+  },
+  {
+    "Num":130,
+    "Joker":"Hit the Road",
+    "Effect":"This Joker gains X0.5 Mult for every Jack discarded this round(Currently X1 Mult)",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Discard 5 Jacks at the same time.",
+    "Type":"Xm",
+    "Act":"Mixed"
+  },
+  {
+    "Num":131,
+    "Joker":"The Duo",
+    "Effect":"X2 Mult if played hand contains a Pair",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win a run without playing a Pair.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":132,
+    "Joker":"The Trio",
+    "Effect":"X3 Mult if played hand contains a Three of a Kind",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win a run without playing a Three of a Kind.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":133,
+    "Joker":"The Family",
+    "Effect":"X4 Mult if played hand contains a Four of a Kind",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win a run without playing a Four of a Kind.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":134,
+    "Joker":"The Order",
+    "Effect":"X3 Mult if played hand contains a Straight",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win a run without playing a Straight.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":135,
+    "Joker":"The Tribe",
+    "Effect":"X2 Mult if played hand contains a Flush",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win a run without playing a Flush.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":136,
+    "Joker":"Stuntman",
+    "Effect":"+250 Chips,-2 hand size",
+    "Cost":7,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Earn at least 100 million (100,000,000) Chips in a single hand.",
+    "Type":"+c",
+    "Act":"Indep."
+  },
+  {
+    "Num":137,
+    "Joker":"Invisible Joker",
+    "Effect":"After 2 rounds, sell this card to Duplicate a random Joker(Currently 0\/2)(Removes Negative from copy)",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Win a game while never having more than 4 jokers.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":138,
+    "Joker":"Brainstorm",
+    "Effect":"Copies the ability of leftmost Joker",
+    "Cost":10,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Discard a Royal Flush.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":139,
+    "Joker":"Satellite",
+    "Effect":"Earn $1 at end of round per unique Planet card used this run",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have at least $400.",
+    "Type":"+$",
+    "Act":null
+  },
+  {
+    "Num":140,
+    "Joker":"Shoot the Moon",
+    "Effect":"Each Queen held in hand gives +13 Mult",
+    "Cost":5,
+    "Rarity":"Common",
+    "Unlock Requirement":"Play every Heart card in your deck in one round.",
+    "Type":"+m",
+    "Act":"On Held"
+  },
+  {
+    "Num":141,
+    "Joker":"Driver's License",
+    "Effect":"X3 Mult if you have at least 16 Enhanced cards in your full deck(Currently 0)",
+    "Cost":7,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Enhance 16 cards in your deck",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":142,
+    "Joker":"Cartomancer",
+    "Effect":"Create a Tarot card when Blind is selected(Must have room)",
+    "Cost":6,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Discover every Tarot Card.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":143,
+    "Joker":"Astronomer",
+    "Effect":"All Planet cards and Celestial Packs in the shop are free",
+    "Cost":8,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Discover all Planet cards.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":144,
+    "Joker":"Burnt Joker",
+    "Effect":"Upgrade the level of the first discarded poker hand each round",
+    "Cost":8,
+    "Rarity":"Rare",
+    "Unlock Requirement":"Sell 50 cards.",
+    "Type":"!!",
+    "Act":"On Discard"
+  },
+  {
+    "Num":145,
+    "Joker":"Bootstraps",
+    "Effect":"+2 Mult for every $5 you have(Currently +0 Mult)",
+    "Cost":7,
+    "Rarity":"Uncommon",
+    "Unlock Requirement":"Have at least 2 Polychrome Jokers at the same time.",
+    "Type":"+m",
+    "Act":"Indep."
+  },
+  {
+    "Num":146,
+    "Joker":"Canio",
+    "Effect":"This Joker gains X1 Mult when a face card is destroyed(Currently X1 Mult)",
+    "Cost":null,
+    "Rarity":"Legendary",
+    "Unlock Requirement":"Find this Joker from the Soul card.",
+    "Type":"Xm",
+    "Act":"Indep."
+  },
+  {
+    "Num":147,
+    "Joker":"Triboulet",
+    "Effect":"Played Kings and Queens each give X2 Mult when scored",
+    "Cost":null,
+    "Rarity":"Legendary",
+    "Unlock Requirement":"Find this Joker from the Soul card.",
+    "Type":"Xm",
+    "Act":"On Scored"
+  },
+  {
+    "Num":148,
+    "Joker":"Yorick",
+    "Effect":"This Joker gains X1 Mult every 23 [23] cards discarded(Currently X1 Mult)",
+    "Cost":null,
+    "Rarity":"Legendary",
+    "Unlock Requirement":"Find this Joker from the Soul card.",
+    "Type":"Xm",
+    "Act":"Mixed"
+  },
+  {
+    "Num":149,
+    "Joker":"Chicot",
+    "Effect":"Disables effect of every Boss Blind",
+    "Cost":null,
+    "Rarity":"Legendary",
+    "Unlock Requirement":"Find this Joker from the Soul card.",
+    "Type":"!!",
+    "Act":null
+  },
+  {
+    "Num":150,
+    "Joker":"Perkeo",
+    "Effect":"Creates a Negative copy of 1 random consumable card in your possession at the end of the shop",
+    "Cost":null,
+    "Rarity":"Legendary",
+    "Unlock Requirement":"Find this Joker from the Soul card.",
+    "Type":"!!",
+    "Act":null
+  }
+]
